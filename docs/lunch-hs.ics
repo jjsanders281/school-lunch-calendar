@@ -9,7 +9,7 @@ BEGIN:VEVENT
 SUMMARY:Walking Taco
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:5468adf01959c80015b2a0af27ec9196@bayhs-lunch
 DESCRIPTION:Entree: Walking Taco\nWith: Dinner Roll\, Cornbread\nVegetable
  s: Vegetable Bar\, Baby Carrots\, Celery Sticks\nFruit: Fresh Fruit Variet
@@ -20,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:Tangerine Chicken
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:0e83937f7209a6967981207831f8983a@bayhs-lunch
 DESCRIPTION:Entree: Tangerine Chicken\nWith: Fried Brown Rice WG\, Vegetab
  le Egg Roll\, Fortune Cookies\, Dinner Roll\, Cornbread\nVegetables: Veget
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:BBQ Chicken Mac & Cheese
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:5f402235f5dc7ccfbc6cd78a34c51785@bayhs-lunch
 DESCRIPTION:Entree: BBQ Chicken Mac & Cheese\nWith: Wheat Breadstick\, Din
  ner Roll\, Cornbread\nVegetables: Vegetable Bar\, Baby Carrots\, Celery St
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Veggie Pizza
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:a34a0ceb033a818a6d25d2c2548aed41@bayhs-lunch
 DESCRIPTION:Entree: Veggie Pizza\nWith: Pepperoni Pizza\, Cheese Pizza\, S
  ausage Pizza\, Dinner Roll\, Cornbread\nVegetables: Vegetable Bar\, Celery
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:Hot Dog on WG Bun
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:8c9710907a85a3de379694121fe6c234@bayhs-lunch
 DESCRIPTION:Entree: Hot Dog on WG Bun\nWith: Beef Chili\, Baked Beans\, Di
  nner Roll\, Cornbread\nVegetables: Vegetable Bar\, Baby Carrots\, Celery S
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Walking Taco
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:b7d7cb3de9c0e5e7073c0588e7746cc5@bayhs-lunch
 DESCRIPTION:Entree: Walking Taco\nWith: Dinner Roll\, Cornbread\nVegetable
  s: Vegetable Bar\, Baby Carrots\, Celery Sticks\nFruit: Fresh Fruit Variet
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:General Tso's Chicken
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:ea95d630bcef2ec0aa513a6a4e3703b2@bayhs-lunch
 DESCRIPTION:Entree: General Tso's Chicken\nWith: Fried Brown Rice WG\, Veg
  etable Egg Roll\, Fortune Cookies\, Dinner Roll\, Cornbread\nVegetables: V
@@ -91,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:Meat Lasagna
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:4464606359c547c5a28641f3c3061a83@bayhs-lunch
 DESCRIPTION:Entree: Meat Lasagna\nWith: Dinner Roll\, Cornbread\nVegetable
  s: Vegetable Bar\, Baby Carrots\, Celery Sticks\nFruit: Fresh Fruit Variet
@@ -102,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:Veggie Pizza
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:9e6e3e570ba1933d6d235225f5f3290d@bayhs-lunch
 DESCRIPTION:Entree: Veggie Pizza\nWith: Pepperoni Pizza\, Cheese Pizza\, S
  ausage Pizza\, Dinner Roll\, Cornbread\nVegetables: Vegetable Bar\, Celery
@@ -114,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:Cheeseburger
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:21811535245c3ba81362053f064fd3a1@bayhs-lunch
 DESCRIPTION:Entree: Cheeseburger\nWith: Romaine Lettuce\, Tomato Slices\, 
  Sliced Red Onions\, Dill Pickles\, Sidewinders French Fries\, Dinner Roll
@@ -127,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:Walking Taco
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:198affb4bcbb5c2e0ee8c3c17e6261c1@bayhs-lunch
 DESCRIPTION:Entree: Walking Taco\nWith: Dinner Roll\, Cornbread\nVegetable
  s: Vegetable Bar\, Baby Carrots\, Celery Sticks\nFruit: Fresh Fruit Variet
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Tangerine Chicken
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:ebbcc8871cfd21010de4d3fae97fd72c@bayhs-lunch
 DESCRIPTION:Entree: Tangerine Chicken\nWith: Fried Brown Rice WG\, Vegetab
  le Egg Roll\, Fortune Cookies\, Dinner Roll\, Cornbread\nVegetables: Veget
@@ -150,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:BBQ Chicken Mac & Cheese
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:9abe47b826c68f76d79aed41c57cfd85@bayhs-lunch
 DESCRIPTION:Entree: BBQ Chicken Mac & Cheese\nWith: Wheat Breadstick\, Din
  ner Roll\, Cornbread\nVegetables: Vegetable Bar\, Baby Carrots\, Celery St
@@ -162,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:Veggie Pizza
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261206T185726Z
+DTSTAMP:20261214T021452Z
 UID:0645b438865310cd8e6ca7033d6884c2@bayhs-lunch
 DESCRIPTION:Entree: Veggie Pizza\nWith: Pepperoni Pizza\, Cheese Pizza\, S
  ausage Pizza\, Dinner Roll\, Cornbread\nVegetables: Vegetable Bar\, Celery
