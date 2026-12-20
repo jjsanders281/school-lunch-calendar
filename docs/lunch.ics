@@ -7,143 +7,184 @@ X-WR-CALNAME:Bay MS Lunch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:Pizza Hut Cheese Pizza (Whole Wheat Dough)
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261214T021452Z
-UID:9a24334a61bf3ab254e2e7d1c5b76645@bayms-lunch
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20261220T155412Z
+UID:1d199a8651a05955433aa7b1b4ee624d@bayms-lunch
+DESCRIPTION:Entree: Pizza Hut Cheese Pizza (Whole Wheat Dough)\nWith: Side
+  Salad\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
+ ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spaghetti w/ Meatballs
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+DTSTAMP:20261220T155412Z
+UID:0b46406d21e1dd714f8d15c9063b593c@bayms-lunch
+DESCRIPTION:Entree: Spaghetti w/ Meatballs\nWith: Broccoli\, Wheat Breadst
+ ick\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety
+ \nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cheeseburger
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DTSTAMP:20261220T155412Z
+UID:13abcb64e7eb372b9961a144bd5bccc2@bayms-lunch
+DESCRIPTION:Entree: Cheeseburger\nWith: Baked Beans\, Tater Puffs\nVegetab
+ les: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDE
+ N FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crispy Chicken Ranch Wrap
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DTSTAMP:20261220T155412Z
+UID:4e6d09b0354aafeb8655ee40951ff791@bayms-lunch
+DESCRIPTION:Entree: Crispy Chicken Ranch Wrap\nWith: Cucumber Slices\, Lay
+ s Oven Baked Potato Chips\nVegetables: Celery Sticks\, Baby Carrots\nFruit
+ : Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Popcorn Chicken
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DTSTAMP:20261220T155412Z
+UID:417299a83c31f1cef713ac6f402a1f0e@bayms-lunch
+DESCRIPTION:Entree: Popcorn Chicken\nWith: Cooked Penne Noodles\, Oven Roa
+ sted Parmesan Broccoli\nVegetables: Celery Sticks\, Baby Carrots\nFruit: F
+ resh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pizza Hut Cheese Pizza (Whole Wheat Dough)
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261220T155412Z
+UID:d054c803e3199e0d34a8e9354bdb3fe5@bayms-lunch
+DESCRIPTION:Entree: Pizza Hut Cheese Pizza (Whole Wheat Dough)\nWith: Side
+  Salad\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
+ ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ramen Bar
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+DTSTAMP:20261220T155412Z
+UID:684446ab15a6d363f3ac8ab825f10260@bayms-lunch
+DESCRIPTION:Entree: Ramen Bar\nVegetables: Celery Sticks\, Baby Carrots\nF
+ ruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Walking Taco
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20261220T155412Z
+UID:ef46d6a9a322d98d955d9166671c77eb@bayms-lunch
+DESCRIPTION:Entree: Walking Taco\nWith: Seasoned Black Beans\, Whole Kerna
+ l Corn\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
+ ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Baked Potato Bar
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DTSTAMP:20261220T155412Z
+UID:bbcd0f9d8a8ad2ee118f49ebe04a89ac@bayms-lunch
+DESCRIPTION:Entree: Baked Potato Bar\nWith: Beef Shreds\, Steamed Broccoli
+ \, Cheddar Cheese\, Sour Cream\, Chocolate Chip Muffin\nVegetables: Celery
+  Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE 
+ CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pizza Hut Cheese Pizza (Whole Wheat Dough)
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+DTSTAMP:20261220T155412Z
+UID:1b7f159e20c3fae87059d4dac37c6bfc@bayms-lunch
 DESCRIPTION:Entree: Pizza Hut Cheese Pizza (Whole Wheat Dough)\nWith: Side
   Salad\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
  ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mini Eggo Bites
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-DTSTAMP:20261214T021452Z
-UID:15383e5c00bb4a6676ab280712822030@bayms-lunch
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261220T155412Z
+UID:098cfc4f8e526b583bd44dc7f953dcce@bayms-lunch
 DESCRIPTION:Entree: Mini Eggo Bites\nWith: Sausage Links\, Strawberry Yogu
  rt\, Seasoned Hashbrown Patties\, Mango Wango Juice\nVegetables: Celery St
  icks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHO
  COLATE MILK\, 1% Milk
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cheeseburger
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261214T021452Z
-UID:dae89bf00923f61d778cfa299f3c0039@bayms-lunch
-DESCRIPTION:Entree: Cheeseburger\nWith: Baked Beans\, Tater Puffs\nVegetab
- les: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDE
- N FAT FREE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cheesy Mac Bites
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261214T021452Z
-UID:5b94d9505cf6e5353d204258df5c801e@bayms-lunch
-DESCRIPTION:Entree: Cheesy Mac Bites\nVegetables: Celery Sticks\, Baby Car
- rots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1
- % Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Popcorn Chicken
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-DTSTAMP:20261214T021452Z
-UID:28e25b6798b8eb53c08dd93cdf4cb8a7@bayms-lunch
-DESCRIPTION:Entree: Popcorn Chicken\nWith: Cooked Penne Noodles\nVegetable
- s: Baby Carrots\, Celery Sticks\, Broccoli\nFruit: Fresh Fruit Variety\nMi
- lk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pizza Hut Cheese Pizza (Whole Wheat Dough)
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-DTSTAMP:20261214T021452Z
-UID:ea4f153f341e73f66a22b8ddf4c8e57b@bayms-lunch
-DESCRIPTION:Entree: Pizza Hut Cheese Pizza (Whole Wheat Dough)\nWith: Side
-  Salad\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
- ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ham and Cheese Sandwich - HOT
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261214T021452Z
-UID:1777d60e3601f3112c0977708343e3f6@bayms-lunch
-DESCRIPTION:Entree: Ham and Cheese Sandwich\nWith: Seasoned French Fries\n
- Vegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk
- : BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Walking Taco Doritos
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261214T021452Z
-UID:8c2bc63bbb5de12b6086736aa2eea170@bayms-lunch
-DESCRIPTION:Entree: Walking Taco Doritos\nWith: Seasoned Black Beans\, Who
- le Kernal Corn\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fru
- it Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mini Corn Dogs
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-DTSTAMP:20261214T021452Z
-UID:cf00813232dcb252a4f91dfb86126b19@bayms-lunch
-DESCRIPTION:Entree: Mini Corn Dogs\nWith: Cucumber Slices\nVegetables: Cel
- ery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FR
- EE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Popcorn Chicken Bowl
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T021452Z
-UID:a28ef0d04a13428a0d073091fede09ed@bayms-lunch
-DESCRIPTION:Entree: Popcorn Chicken Bowl\nVegetables: Celery Sticks\, Baby
-  Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK
- \, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pizza Hut Cheese Pizza (Whole Wheat Dough)
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261214T021452Z
-UID:f0c0e7426b860fc2c7b5edb48ea60a6a@bayms-lunch
-DESCRIPTION:Entree: Pizza Hut Cheese Pizza (Whole Wheat Dough)\nWith: Side
-  Salad\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
- ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pork Carnitas Bowl
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261214T021452Z
-UID:5c16848af5e91f8fa8b209217984bccf@bayms-lunch
-DESCRIPTION:Entree: Pork Carnitas Bowl\nVegetables: Celery Sticks\, Baby C
- arrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\,
-  1% Milk
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Crispy Chicken Sandwich
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261214T021452Z
-UID:a50989a4fa305a00c67a5f96a054403b@bayms-lunch
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DTSTAMP:20261220T155412Z
+UID:d7cad5d684a687a6233c345c633b2642@bayms-lunch
 DESCRIPTION:Entree: Crispy Chicken Sandwich\nWith: Baked Beans\, Potato Sm
  iles\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety
  \nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pizza Crunchers 
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T021452Z
-UID:2f0d2f72923f4188948a9724962282ae@bayms-lunch
-DESCRIPTION:Entree: Pizza Crunchers \nWith: Marinara Sauce\, Broccoli\nVeg
- etables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: B
- ORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+SUMMARY:Bosco Sticks with Marinara Sauce
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+DTSTAMP:20261220T155412Z
+UID:5eead6a91c05a29fa7b6e02e880363da@bayms-lunch
+DESCRIPTION:Entree: Bosco Sticks with Marinara Sauce\nWith: Cut Green Bean
+ s\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nM
+ ilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boneless Chicken Wings
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261220T155412Z
+UID:9ccce0bba55be3cccd62ff380c41b19d@bayms-lunch
+DESCRIPTION:Entree: Boneless Chicken Wings\nWith: Au Gratin Potatoes \, Br
+ occoli\, Chocolate Chip Cookie\nVegetables: Celery Sticks\, Baby Carrots\n
+ Fruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pizza Hut Cheese Pizza (Whole Wheat Dough)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261220T155412Z
+UID:00762a0a2c278b3f6674c617cb4db469@bayms-lunch
+DESCRIPTION:Entree: Pizza Hut Cheese Pizza (Whole Wheat Dough)\nWith: Side
+  Salad\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Varie
+ ty\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Turkey Ham & Cheese Croissant Sandwich
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261220T155412Z
+UID:ae536aa0c6c0d15bc53a74c7ca998201@bayms-lunch
+DESCRIPTION:Entree: Turkey Ham & Cheese Croissant Sandwich\nWith: Seasoned
+  French Fries\nVegetables: Celery Sticks\, Baby Carrots\nFruit: Fresh Frui
+ t Variety\nMilk: BORDEN FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Flour Tortilla - BURRITO BOWL
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261220T155412Z
+UID:1f149e96e46106a648d22d07d7961e27@bayms-lunch
+DESCRIPTION:Entree: Flour Tortilla\nWith: Brown Rice\, Shredded Beef\, Sea
+ soned Chicken Fajitas\, Seasoned Black Beans\, Whole Kernal Corn\nVegetabl
+ es: Celery Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN
+  FAT FREE CHOCOLATE MILK\, 1% Milk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mini Corn Dogs
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261220T155412Z
+UID:19269786eac0bca904a84ac8c1203d1e@bayms-lunch
+DESCRIPTION:Entree: Mini Corn Dogs\nWith: Veggie Sticks\nVegetables: Celer
+ y Sticks\, Baby Carrots\nFruit: Fresh Fruit Variety\nMilk: BORDEN FAT FREE
+  CHOCOLATE MILK\, 1% Milk
 END:VEVENT
 END:VCALENDAR
